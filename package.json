@@ -1,0 +1,19 @@
+{
+  "name": "instagram-reel-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cloudflare-native Instagram reel downloader using Workers, Browser Rendering, and R2.",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "cf:dev": "wrangler dev --remote",
+    "cf:deploy": "wrangler deploy",
+    "cf:typegen": "wrangler types"
+  },
+  "dependencies": {
+    "@cloudflare/playwright": "^1.1.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
